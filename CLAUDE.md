@@ -1,5 +1,7 @@
 # Project Agent Instructions
 
+`AGENTS.md` is a symbolic link to this file: edit `CLAUDE.md` only.
+
 This repository contains the personal website for Pablo Villoslada-Blanco, PhD, published with GitHub Pages at https://pvilloslada.com/.
 
 Use these instructions for Codex, Claude, or any other coding agent working on this project.
