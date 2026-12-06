@@ -123,29 +123,31 @@ Example: if 7 completed years have passed and it is after the anniversary, show 
 
 ### Software and data systems
 
-Source: manually maintained portfolio count.
+Source: `pvb-cv-system` master (`products_software`), checked by its `check_web.py`.
 
-Current count is:
+Rule (decided 2026-12-06): one top-level web product = one system. Entries with `part_of`
+(the Atalaya agents Brief and the CV/profile sync system) are shown inside the Atalaya card
+but not counted. Current count is:
 
 ```text
-11
+10
 ```
 
 Counted systems:
 
 - PDACMOC
 - PDAConsensus
-- PVB Intelligence Brief
+- Atalaya
+- Sample Tracker (private PANCAID deployment + public demo: one system)
+- iDESC
+- LaTeX Documents
+- Quarto Slides
 - Virome bioinformatics pipeline
-- iDESC package improvements
 - ORACLE
 - LORE-AI
-- LaTeX Documents system
-- Quarto Slides system
-- PANCAID Sample Tracker
-- CV & profile sync system (pvb-cv-system)
 
-Use the exact number, not a `+` bucket. This metric includes public products, private scientific production systems, bioinformatics pipelines, package contributions, and in-development software systems.
+Use the exact number, not a `+` bucket. Never edit this number by hand: change the master
+and follow the checker's `web_sync.md`.
 
 ### PubMed records
 
@@ -169,10 +171,10 @@ The HTML should always include a visible initial value, never `...`, so the page
 
 Source: CVN, not automated.
 
-Current CVN says 28 works presented in national and international congresses, so the visible metric is:
+Current master count is 41 conference contributions (`data-manual-count="41"`), so the visible metric is:
 
 ```text
-25+
+40+
 ```
 
 Use the same block-of-5 rule:
